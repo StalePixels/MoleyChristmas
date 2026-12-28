@@ -1,0 +1,14 @@
+{
+ "regions": [
+  {"name": "main", "page": 90, "first": "0x6000",
+   "pieces": [{"file": 1, "offset": 560, "length": 40960}]}
+ ],
+ "groups": [
+  {"name": "main", "region": "main", "page": 95, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "cast", "first": 0, "count": 256}
+ ],
+ "pictures": [],
+ "data": []
+}
