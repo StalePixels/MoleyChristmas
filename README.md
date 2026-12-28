@@ -8,7 +8,17 @@ The mod has 256-colour pictures, hardware sprites that move on every frame, and 
 
 ## Get the game
 
-Copy `MoleyChristmas.nex` to a folder on the SD card, and open it in the NextZXOS Browser. The first run downloads the original tape through the Next's WiFi and saves it as `Moley Christmas.tap`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
+The game is on SPUN, the Next's package manager: [Moley Christmas Enhancer](https://spun.nextbestnetwork.com/catalogue/1lrx5z). On a Next with SPUN:
+
+```
+.spun get 1lrx5z
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/1lrx5z/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/moley_christmas](https://www.stalepixels.com/dev/spooge/moley_christmas/).
+
+## Start it
+
+Open `MoleyChristmas.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `Moley Christmas.tap`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 ## Controls
 
